@@ -11,7 +11,6 @@
 /* ************************************************************************** */
 
 #include "get_next_line.h"
-#include "get_next_line.h"
 
 static char	*read_to_resto(int fd, char *resto)
 {
